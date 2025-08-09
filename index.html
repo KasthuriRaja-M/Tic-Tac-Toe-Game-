@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tic-Tac-Toe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app" aria-label="Tic-Tac-Toe game">
+      <header class="header">
+        <h1>Tic‑Tac‑Toe</h1>
+        <p id="status" class="status" aria-live="polite">X's turn</p>
+      </header>
+
+      <section class="scoreboard" aria-label="Scoreboard">
+        <div class="score">
+          <span class="badge badge-x">X</span>
+          <span id="score-x">0</span>
+        </div>
+        <div class="score">
+          <span class="badge badge-draw">Draw</span>
+          <span id="score-draw">0</span>
+        </div>
+        <div class="score">
+          <span class="badge badge-o">O</span>
+          <span id="score-o">0</span>
+        </div>
+      </section>
+
+      <section class="board" id="board" role="grid" aria-label="3 by 3 game board">
+        <button class="cell" role="gridcell" aria-label="Cell 1" data-index="0"></button>
+        <button class="cell" role="gridcell" aria-label="Cell 2" data-index="1"></button>
+        <button class="cell" role="gridcell" aria-label="Cell 3" data-index="2"></button>
+        <button class="cell" role="gridcell" aria-label="Cell 4" data-index="3"></button>
+        <button class="cell" role="gridcell" aria-label="Cell 5" data-index="4"></button>
+        <button class="cell" role="gridcell" aria-label="Cell 6" data-index="5"></button>
+        <button class="cell" role="gridcell" aria-label="Cell 7" data-index="6"></button>
+        <button class="cell" role="gridcell" aria-label="Cell 8" data-index="7"></button>
+        <button class="cell" role="gridcell" aria-label="Cell 9" data-index="8"></button>
+      </section>
+
+      <section class="controls">
+        <button id="undo" class="btn" type="button" disabled>Undo</button>
+        <button id="reset" class="btn btn-primary" type="button">New Game</button>
+        <button id="reset-scores" class="btn btn-ghost" type="button" title="Reset all scores">
+          Reset Scores
+        </button>
+      </section>
+
+      <footer class="footer">
+        <small>Built with plain HTML, CSS, and JavaScript.</small>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+
+
